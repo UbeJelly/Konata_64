@@ -18,5 +18,7 @@ Konata x Shana inspiration
 |-------------|--------------|
 | [How to Draw Konata Izumi as Shana - Lucky Star - How to Draw Anime MS Paint Tutorial ANIME PARODY](https://www.youtube.com/watch?v=TvlnQgAznO4) | [Can't find the artist but here's a Tenor GIF](https://tenor.com/view/lucky-star-anime-konata-izumi-dancing-dance-gif-14835418) |
 
+https://github.com/user-attachments/assets/68e4032b-5281-4812-9aed-8a9946823dff
+
 > [!NOTE]  
 > I'm still new to Blender, so the model is really off and is just a reskin for the most part. The UVs are off and is a result of trial and error.
